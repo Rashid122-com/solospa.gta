@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SoloSpa provides premium mobile automotive detailing and restoration directly to your location in the Greater Toronto Area (GTA). Driven by precision. Book interior, exterior, ceramic coating, and memberships.">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solospa.gta/">
+  <meta property="og:title" content="SoloSpa | Premium Mobile Automotive Detailing GTA">
+  <meta property="og:description" content="Experience professional luxury automotive detailing at your convenience. Servicing sports cars, luxury vehicles, and daily drivers across the GTA.">
+  <meta property="og:image" content="assets/images/hero.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://solospa.gta/">
+  <meta property="twitter:title" content="SoloSpa | Premium Mobile Automotive Detailing GTA">
+  <meta property="twitter:description" content="Driven by precision. Premium mobile automotive detailing and ceramic coatings across the Greater Toronto Area.">
+  <meta property="twitter:image" content="assets/images/hero.jpg">
+
+  <title>SoloSpa | Premium Mobile Automotive Detailing & Restoration GTA</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDetailing",
+    "name": "SoloSpa Mobile Detailing",
+    "image": "assets/images/hero.jpg",
+    "@id": "https://solospa.gta/#business",
+    "url": "https://solospa.gta/",
+    "telephone": "+16475550190",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Greater Toronto Area",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "43.6532",
+      "longitude": "-79.3832"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "20:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/solospa.gta"
+    ],
+    "areaServed": "Greater Toronto Area (GTA)"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">SOLOSPA</div>
+      <div class="preloader-bar">
+        <div class="preloader-progress"></div>
+      </div>
+      <div class="preloader-status">Precision Detailing Initializing...</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="#home" class="logo hover-interactive">
+        <span>SOLO</span>SPA<span class="logo-dot">.</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active hover-interactive">Home</a>
+        <a href="#about" class="nav-link hover-interactive">About</a>
+        <a href="#services" class="nav-link hover-interactive">Services</a>
+        <a href="#memberships" class="nav-link hover-interactive">Memberships</a>
+        <a href="#gallery" class="nav-link hover-interactive">Gallery</a>
+        <a href="#contact" class="nav-link hover-interactive">Contact</a>
+      </nav>
+      <div class="hamburger hover-interactive" id="hamburger-menu" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero -->
+  <section id="home" class="hero">
+    <div class="hero-bg parallax-target" style="background-image: url('assets/images/hero.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-reveal">
+      <div class="hero-tagline scroll-anim fade-in">DRIVEN BY PRECISION</div>
+      <h1 class="hero-title scroll-anim slide-up">Driven by Precision<span class="accent-dot">.</span></h1>
+      <p class="hero-subtitle scroll-anim slide-up">Premium Mobile Automotive Detailing Across the GTA</p>
+      <div class="hero-buttons scroll-anim slide-up">
+        <a href="#contact" class="btn btn-primary hover-interactive ripple-btn">Book Appointment</a>
+        <a href="#services" class="btn btn-secondary hover-interactive ripple-btn">View Services</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator hover-interactive" aria-label="Scroll Down">
+      <span class="mouse">
+        <span class="wheel"></span>
+      </span>
+      <span class="arrow-down"></span>
+    </a>
+  </section>
+
+  <!-- Section 2: About -->
+  <section id="about" class="about-section">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-info scroll-anim fade-in">
+          <span class="section-tag">ABOUT SOLOSPA</span>
+          <h2 class="section-title">We Bring the Elite Detail Studio To You</h2>
+          <p class="about-desc">
+            SoloSpa provides premium mobile detailing directly at your location. We cater to sports cars, luxury vehicles, and discerning enthusiasts who demand perfection without compromising their time.
+          </p>
+          <p class="about-desc">
+            Every wash, polish, and ceramic coating is handled with meticulous craftsmanship. We use advanced techniques, studio-grade equipment, and premium products to elevate your vehicle's gloss and protect its value.
+          </p>
+          
+          <div class="stats-container">
+            <div class="stat-card glass-card">
+              <div class="stat-num" data-target="950">0</div>
+              <div class="stat-label">Vehicles Detailed</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num" data-target="100">0</div>
+              <div class="stat-label">% Satisfaction</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num" data-target="5">0</div>
+              <div class="stat-label">Star Google Rating</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-pillars scroll-anim slide-up">
+          <div class="pillar-card glass-card hover-interactive">
+            <div class="pillar-icon">
+              <!-- Convenience Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Convenience</h3>
+            <p>Skip the waiting room. We detail your vehicle at your home, office, or private hangar in the GTA.</p>
+          </div>
+          <div class="pillar-card glass-card hover-interactive">
+            <div class="pillar-icon">
+              <!-- Professionalism Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Professionalism</h3>
+            <p>Our detailers are certified, fully insured, and background-checked for absolute peace of mind.</p>
+          </div>
+          <div class="pillar-card glass-card hover-interactive">
+            <div class="pillar-icon">
+              <!-- Attention to Detail Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M3 12h3m12 0h3M12 3v3m0 12v3"/></svg>
+            </div>
+            <h3>Attention to Detail</h3>
+            <p>From custom Q-tips for vents to paint correction gauges, no millimeter is overlooked.</p>
+          </div>
+          <div class="pillar-card glass-card hover-interactive">
+            <div class="pillar-icon">
+              <!-- Mobile Service Icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><line x1="16" y1="8" x2="20" y2="8"/><line x1="16" y1="12" x2="23" y2="12"/><circle cx="4.5" cy="18.5" r="2.5"/><circle cx="12.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Mobile Service</h3>
+            <p>Equipped with onboard power, deionized pure water, and climate-controlled detailing canopies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Services -->
+  <section id="services" class="services-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">OUR SERVICES</span>
+        <h2 class="section-title">Bespoke Detailing & Restoration</h2>
+        <p class="section-subtitle">Tailored treatments designed to preserve, protect, and perfect your vehicle.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Exterior Detail -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 18V5a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v13"/><path d="M3 20h18"/><circle cx="12" cy="9" r="2"/></svg>
+          </div>
+          <h3>Exterior Detail</h3>
+          <p>Multi-stage hand wash, chemical decontamination, iron removal, clay bar, and a premium sealant coat. Restores factory shine and depth.</p>
+          <ul class="service-features">
+            <li>Stage-1 Foam Bath</li>
+            <li>Clay Bar & Iron Decon</li>
+            <li>Hand Dried (Plush Microfibers)</li>
+            <li>Wheel & Tire Deep Clean</li>
+          </ul>
+        </div>
+
+        <!-- Service 2: Interior Detail -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.1s;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Interior Detail</h3>
+          <p>Deep steam extraction, leather conditioning, dashboard UV shielding, and detailed vent cleaning. Leaves a fresh, matte showroom finish.</p>
+          <ul class="service-features">
+            <li>Hot Water Steam Extraction</li>
+            <li>Leather Scrub & Feed</li>
+            <li>Odor Elimination Treatment</li>
+            <li>Detail Vent & Crevice Clean</li>
+          </ul>
+        </div>
+
+        <!-- Service 3: Paint Decontamination -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.2s;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Paint Decontamination</h3>
+          <p>Elimination of embedded pollutants like industrial fallout, rail dust, tree sap, and road tar. Prepares paint for correction and coating.</p>
+          <ul class="service-features">
+            <li>pH Neutral Wash Prep</li>
+            <li>Chemical Tar & Iron Removal</li>
+            <li>Fine Clay Aggressive Treatment</li>
+            <li>IPA Panel Wipe Prep</li>
+          </ul>
+        </div>
+
+        <!-- Service 4: Ceramic Coating -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+          </div>
+          <h3>Ceramic Coating</h3>
+          <p>Ultimate shielding. Applies a semi-permanent quartz layer providing hydrophobic protection, chemical resilience, and intense candy gloss.</p>
+          <ul class="service-features">
+            <li>9H Hardness Protection</li>
+            <li>Super Hydrophobic Layer</li>
+            <li>5-Year Warranty Cover</li>
+            <li>UV & Oxidation Shield</li>
+          </ul>
+        </div>
+
+        <!-- Service 5: Engine Bay Detailing -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.1s;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/></svg>
+          </div>
+          <h3>Engine Bay Cleaning</h3>
+          <p>Meticulous cleaning of the engine compartment. Safe degreasing, steam cleaning, drying, and factory-finish dressing. Insured & electrical-safe.</p>
+          <ul class="service-features">
+            <li>Sensitive Electrical Cover</li>
+            <li>Heavy Degreaser Treatment</li>
+            <li>Low Pressure Steam Cleaning</li>
+            <li>Dry Matte Satin Dressing</li>
+          </ul>
+        </div>
+
+        <!-- Service 6: Maintenance Wash -->
+        <div class="service-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.2s;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 22h20L12 2z"/></svg>
+          </div>
+          <h3>Maintenance Wash</h3>
+          <p>For existing ceramic coating or premium detail clients. Safe, scratch-free multi-bucket wash to maintain deep gloss and hydrophobic properties.</p>
+          <ul class="service-features">
+            <li>3-Bucket Scratch-Free Method</li>
+            <li>Coating Topper Boost Spray</li>
+            <li>Wheel Barrel Cleaning</li>
+            <li>Premium Interior Vacuum</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Membership Plans -->
+  <section id="memberships" class="memberships-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">MEMBERSHIP PLANS</span>
+        <h2 class="section-title">SoloSpa Concierge Club</h2>
+        <p class="section-subtitle">Keep your vehicle in pristine, showroom condition year-round with automated luxury detail routines.</p>
+      </div>
+
+      <div class="memberships-grid">
+        <!-- Membership 1: Essential -->
+        <div class="membership-card glass-card scroll-anim slide-up hover-interactive">
+          <div class="card-badge">STANDARD</div>
+          <h3>Essential</h3>
+          <div class="price">$149<span>/month</span></div>
+          <p class="plan-desc">Perfect for daily drivers wanting a high-standard routine wash and clean.</p>
+          <hr>
+          <ul class="plan-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 1 Maintenance Wash / Month</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Express Interior Vacuum & Wipe</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Spray Wax Gloss Booster</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 10% Discount on Add-ons</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Standard Booking Window</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full hover-interactive ripple-btn">Select Essential</a>
+        </div>
+
+        <!-- Membership 2: Premium (Recommended) -->
+        <div class="membership-card glass-card recommended scroll-anim slide-up hover-interactive" style="animation-delay: 0.1s;">
+          <div class="card-badge gold-badge">RECOMMENDED</div>
+          <h3>Premium</h3>
+          <div class="price">$279<span>/month</span></div>
+          <p class="plan-desc">Comprehensive monthly detailing to preserve deep gloss, leather quality, and paint thickness.</p>
+          <hr>
+          <ul class="plan-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gold"><polyline points="20 6 9 17 4 12"/></svg> 2 Maintenance Washes / Month</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gold"><polyline points="20 6 9 17 4 12"/></svg> Deluxe Interior Treatment</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gold"><polyline points="20 6 9 17 4 12"/></svg> Clay Bar & Sealant (Quarterly)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gold"><polyline points="20 6 9 17 4 12"/></svg> Priority Next-Day Booking</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-gold"><polyline points="20 6 9 17 4 12"/></svg> 15% Discount on Correction Services</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full hover-interactive ripple-btn">Select Premium</a>
+        </div>
+
+        <!-- Membership 3: Elite -->
+        <div class="membership-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.2s;">
+          <div class="card-badge gold-badge">VIP BLACK LABEL</div>
+          <h3>Elite</h3>
+          <div class="price">$499<span>/month</span></div>
+          <p class="plan-desc">The ultimate protection and luxury concierge detail package for supercars and exotic collections.</p>
+          <hr>
+          <ul class="plan-features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 4 Maintenance Washes / Month</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Full Leather Conditioning & Protection</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Engine Bay Detailing (Bi-annually)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> VIP Same-Day Guaranteed Booking</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 20% Off Ceramic Coating & Correction</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full hover-interactive ripple-btn">Select Elite</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Why Choose SoloSpa -->
+  <section class="why-section">
+    <div class="section-container">
+      <div class="why-grid">
+        <div class="why-header scroll-anim fade-in">
+          <span class="section-tag">WHY CHOOSE SOLOSPA</span>
+          <h2 class="section-title">Redefining Detail Precision</h2>
+          <p class="why-desc">We operate with the absolute belief that detailing is a craft, not a job. Here is how we ensure your vehicle receives world-class treatment on every single appointment.</p>
+          <a href="#contact" class="btn btn-primary hover-interactive ripple-btn">Experience The Difference</a>
+        </div>
+
+        <div class="why-features">
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive">
+            <div class="why-num">01</div>
+            <h3>Mobile Convenience</h3>
+            <p>Our custom detailing vans bring power, filtered spot-free water, and shade directly to your location.</p>
+          </div>
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.1s;">
+            <div class="why-num">02</div>
+            <h3>Premium Products</h3>
+            <p>We source only high-end compounds, coatings, and microfibers imported from Switzerland, Japan, and Italy.</p>
+          </div>
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.2s;">
+            <div class="why-num">03</div>
+            <h3>Attention to Detail</h3>
+            <p>We use paint depth gauges, detailing scopes, and magnifying glasses to guarantee zero swirl marks.</p>
+          </div>
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive">
+            <div class="why-num">04</div>
+            <h3>Insured Service</h3>
+            <p>Complete garage liability, transport, and commercial insurance coverage for exotics and custom builds.</p>
+          </div>
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.1s;">
+            <div class="why-num">05</div>
+            <h3>Reliable Scheduling</h3>
+            <p>We respect your time. Real-time ETA tracking, text updates, and guaranteed arrival windows.</p>
+          </div>
+          <div class="why-card glass-card scroll-anim slide-up hover-interactive" style="animation-delay: 0.2s;">
+            <div class="why-num">06</div>
+            <h3>Satisfaction Focus</h3>
+            <p>Every detail goes through an intensive 50-point quality audit. If it's not perfect, we make it right on the spot.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Before/After Slider -->
+  <section class="before-after-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">PAINT CORRECTION DEMO</span>
+        <h2 class="section-title">Precision Paint Restoration</h2>
+        <p class="section-subtitle">Hover or drag the slider to witness our multi-stage paint correction process in action.</p>
+      </div>
+
+      <div class="slider-wrapper scroll-anim slide-up hover-interactive">
+        <div class="before-after-container" id="before-after-container">
+          <!-- Before (Background) -->
+          <div class="image-container before-image">
+            <img src="assets/images/before.jpg" alt="Swirled scratched paint before correction">
+            <span class="badge badge-before">Swirled & Scratched (Before)</span>
+          </div>
+          <!-- After (Resize Container) -->
+          <div class="image-container after-image" id="after-image-container">
+            <img src="assets/images/after.jpg" alt="Glossy flawless paint after correction">
+            <span class="badge badge-after">Mirror Reflection (After)</span>
+          </div>
+          <!-- Slider Handle -->
+          <div class="slider-handle" id="slider-handle">
+            <div class="arrow-left"></div>
+            <div class="arrow-right"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Gallery -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">OUR WORK GALLERY</span>
+        <h2 class="section-title">SoloSpa GTA Portfolio</h2>
+        <p class="section-subtitle">Real, unedited photos showing the levels of reflection, depth, and cleanliness we achieve.</p>
+      </div>
+
+      <div class="gallery-masonry" id="gallery-masonry">
+        <!-- Image 1 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery1.jpg">
+          <img src="assets/images/gallery1.jpg" alt="Mercedes AMG black metallic wash and gloss reflection" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Metallic Reflective Wash</h4>
+              <span>Exterior Detail</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 2 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery2.jpg" style="animation-delay: 0.05s;">
+          <img src="assets/images/gallery2.jpg" alt="Paint correction polish and machine buffing details" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Machine Paint Buffing</h4>
+              <span>Paint Decontamination</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 3 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery3.jpg" style="animation-delay: 0.1s;">
+          <img src="assets/images/gallery3.jpg" alt="Sports car alloy wheel brake caliper detailing" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Wheel & Caliper Refinement</h4>
+              <span>Exterior Detail</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 4 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery4.jpg" style="animation-delay: 0.15s;">
+          <img src="assets/images/gallery4.jpg" alt="Exotic Porsche 911 rear ceramic coating gloss reflections" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Porsche 911 Candy Gloss</h4>
+              <span>Ceramic Coating</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 5 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery5.jpg" style="animation-delay: 0.2s;">
+          <img src="assets/images/gallery5.jpg" alt="Luxury car interior leather seats steam cleaned and dressed" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Alcantara & Leather Deep Clean</h4>
+              <span>Interior Detail</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 6 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery6.jpg" style="animation-delay: 0.25s;">
+          <img src="assets/images/gallery6.jpg" alt="Snow foam pre wash treatment on sportscar" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Active Snow Foam Pre-Wash</h4>
+              <span>Maintenance Wash</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 7 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery7.jpg" style="animation-delay: 0.3s;">
+          <img src="assets/images/gallery7.jpg" alt="Engine bay deep clean detailing work" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>V8 Engine Bay detailing</h4>
+              <span>Engine Cleaning</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 8 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery8.jpg" style="animation-delay: 0.35s;">
+          <img src="assets/images/gallery8.jpg" alt="Luxury tail lights paint correction gloss highlights" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Optical Clarity Reflection</h4>
+              <span>Ceramic Coating</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+        <!-- Image 9 -->
+        <div class="gallery-item scroll-anim slide-up hover-interactive" data-src="assets/images/gallery9.jpg" style="animation-delay: 0.4s;">
+          <img src="assets/images/gallery9.jpg" alt="Clay bar panel paint contamination process" loading="lazy">
+          <div class="gallery-hover">
+            <div class="gallery-info">
+              <h4>Fine Clay Panel Contaminant Prep</h4>
+              <span>Paint Decontamination</span>
+            </div>
+            <span class="gallery-zoom-icon">+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close hover-interactive" id="lightbox-close">&times;</span>
+    <span class="lightbox-prev hover-interactive" id="lightbox-prev">&#10094;</span>
+    <span class="lightbox-next hover-interactive" id="lightbox-next">&#10095;</span>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Section 8: Process -->
+  <section class="process-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">HOW IT WORKS</span>
+        <h2 class="section-title">Our Detailing Process</h2>
+        <p class="section-subtitle">Four steps to absolute automotive perfection, executed directly at your location.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item scroll-anim slide-up">
+          <div class="timeline-badge">01</div>
+          <div class="timeline-panel glass-card hover-interactive">
+            <h3>Book Appointment</h3>
+            <p>Schedule your mobile service using our simple online form, WhatsApp link, or by phone. Select a time that fits your day and input your car's details.</p>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="timeline-item scroll-anim slide-up">
+          <div class="timeline-badge">02</div>
+          <div class="timeline-panel glass-card hover-interactive">
+            <h3>Precision Arrival</h3>
+            <p>Our custom detailing van arrives at your home or office exactly on schedule. We require nothing but your vehicle keys; we carry on-board power and deionized pure water.</p>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="timeline-item scroll-anim slide-up">
+          <div class="timeline-badge">03</div>
+          <div class="timeline-panel glass-card hover-interactive">
+            <h3>Crafted Detailing</h3>
+            <p>Our detailing specialists carry out the selected services with precision. Using microfiber towels, stage-1 foam, and diagnostic tools, we clean and polish every millimetre.</p>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="timeline-item scroll-anim slide-up">
+          <div class="timeline-badge">04</div>
+          <div class="timeline-panel glass-card hover-interactive">
+            <h3>Drive Away</h3>
+            <p>Review the completed detail with our specialist during a final inspection walkthrough. Enjoy the deep candy gloss, protected coating, and fresh-showroom cabin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: Testimonials -->
+  <section class="testimonials-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">TESTIMONIALS</span>
+        <h2 class="section-title">Client Reviews</h2>
+        <p class="section-subtitle">Hear what sports, luxury vehicle owners, and enthusiasts across the GTA say about SoloSpa.</p>
+      </div>
+
+      <div class="testimonial-slider-container">
+        <div class="testimonial-slider" id="testimonial-slider">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide glass-card hover-interactive active">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"SoloSpa is a game-changer. They detailed my Porsche 911 right in my driveway in Oakville. The paint correction is unbelievable. Not a single swirl mark, and the ceramic coating reflection is mirror-like. Incredible convenience!"</p>
+            <div class="client-info">
+              <h4 class="client-name">Marcus G.</h4>
+              <span class="client-car">Porsche 911 GT3 (Oakville)</span>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide glass-card hover-interactive">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Outstanding service! The interior leather extraction completely refreshed my Range Rover. With two kids, it was in rough shape. Now it smells like brand new. They didn't miss a single details. Booked the monthly membership immediately."</p>
+            <div class="client-info">
+              <h4 class="client-name">Sophia L.</h4>
+              <span class="client-car">Range Rover Sport (Richmond Hill)</span>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide glass-card hover-interactive">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Highly professional crew. They arrived at my condo building in Toronto with a fully equipped detailing van. Deep-cleaned the engine bay and did a clay bar decontamination. Super gloss, very clean, highly recommend them!"</p>
+            <div class="client-info">
+              <h4 class="client-name">Derrick K.</h4>
+              <span class="client-car">Tesla Model S Plaid (Downtown Toronto)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active hover-interactive" data-slide="0"></span>
+          <span class="dot hover-interactive" data-slide="1"></span>
+          <span class="dot hover-interactive" data-slide="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: FAQ -->
+  <section class="faq-section">
+    <div class="section-container">
+      <div class="section-header text-center scroll-anim fade-in">
+        <span class="section-tag">COMMON INQUIRIES</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know about our luxury mobile detailing service.</p>
+      </div>
+
+      <div class="faq-accordion">
+        <!-- FAQ 1 -->
+        <div class="faq-item glass-card scroll-anim slide-up">
+          <div class="faq-question hover-interactive">
+            <h3>How long does detailing take?</h3>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Our standard mobile interior & exterior details typically take between 2.5 to 4 hours. Multi-stage paint corrections and 9H ceramic coatings can take 6 to 10 hours depending on vehicle size and paint quality.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item glass-card scroll-anim slide-up">
+          <div class="faq-question hover-interactive">
+            <h3>Do you travel across the whole GTA?</h3>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes. We service the entire Greater Toronto Area (GTA), including Downtown Toronto, Mississauga, Brampton, Oakville, Vaughan, Richmond Hill, Markham, and Scarborough. Travel within the GTA is included in our service price.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item glass-card scroll-anim slide-up">
+          <div class="faq-question hover-interactive">
+            <h3>Do I need to supply water or electricity?</h3>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>No. Our custom mobile detailing rigs are fully self-sufficient. We carry a silent generator for electricity and a large 100-gallon water tank containing pure, deionized, spot-free detailing water. We only need your keys and a safe space to detail.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item glass-card scroll-anim slide-up">
+          <div class="faq-question hover-interactive">
+            <h3>Do memberships actually save money?</h3>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes. Our memberships offer up to 35% in savings compared to booking individual washes and details. Members also receive priority booking windows, flat-rate discounts on major paint corrections, and VIP ceramic coat maintenance treatments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 11: CTA -->
+  <section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="section-container relative-container">
+      <div class="cta-content text-center scroll-anim fade-in">
+        <h2 class="cta-title">Ready to Make Your Vehicle Shine?</h2>
+        <p class="cta-subtitle">Book a studio-grade detailing treatment at your location. Experience premium precision.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-primary hover-interactive ripple-btn">Book Appointment</a>
+          <a href="tel:+16475550190" class="btn btn-secondary hover-interactive ripple-btn">Call (647) 555-0190</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 12: Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="section-container">
+      <div class="contact-grid">
+        <div class="contact-info-panel scroll-anim fade-in">
+          <span class="section-tag">SECURE APPOINTMENT</span>
+          <h2 class="section-title">Schedule Luxury Care</h2>
+          <p class="contact-desc">Fill out the inquiry form with your vehicle details. A SoloSpa specialist will review your request and contact you within 2 hours to finalize details.</p>
+          
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M22 4l-10 7L2 4"/></svg>
+              </span>
+              <div>
+                <h4>Email US</h4>
+                <p><a href="mailto:info@solospa.ca" class="hover-interactive">info@solospa.ca</a></p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <h4>Direct Phone</h4>
+                <p><a href="tel:+16475550190" class="hover-interactive">+1 (647) 555-0190</a></p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <h4>Location Serviced</h4>
+                <p>Greater Toronto Area (GTA), Ontario</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </span>
+              <div>
+                <h4>Follow Work</h4>
+                <p><a href="https://instagram.com/solospa.gta" target="_blank" rel="noopener" class="hover-interactive">@solospa.gta</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel glass-card scroll-anim slide-up">
+          <form id="appointment-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="client-name">Full Name</label>
+                <input type="text" id="client-name" name="name" placeholder="John Doe" class="hover-interactive">
+                <span class="error-msg" id="name-error">Please enter your name</span>
+              </div>
+              <div class="form-group">
+                <label for="client-email">Email Address</label>
+                <input type="email" id="client-email" name="email" placeholder="john@example.com" class="hover-interactive">
+                <span class="error-msg" id="email-error">Please enter a valid email</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="client-phone">Phone Number</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="(416) 555-0199" class="hover-interactive">
+                <span class="error-msg" id="phone-error">Please enter your phone number</span>
+              </div>
+              <div class="form-group">
+                <label for="vehicle-info">Vehicle Make & Model</label>
+                <input type="text" id="vehicle-info" name="vehicle" placeholder="e.g. 2024 Porsche 911 Carrera" class="hover-interactive">
+                <span class="error-msg" id="vehicle-error">Please specify your vehicle</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service-select">Select Detail Package</label>
+              <select id="service-select" name="service" class="hover-interactive">
+                <option value="" disabled selected>Choose a package...</option>
+                <option value="exterior">Exterior Detail</option>
+                <option value="interior">Interior Detail</option>
+                <option value="decon">Paint Decontamination</option>
+                <option value="coating">Ceramic Coating (9H Hardness)</option>
+                <option value="engine">Engine Bay Cleaning</option>
+                <option value="maintenance">Maintenance Wash</option>
+                <option value="membership">Concierge Membership Inquiry</option>
+              </select>
+              <span class="error-msg" id="service-error">Please select a service</span>
+            </div>
+
+            <div class="form-group">
+              <label for="client-message">Additional Request Notes (Optional)</label>
+              <textarea id="client-message" name="message" rows="4" placeholder="Specify any preferences or special vehicle concerns..." class="hover-interactive"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full hover-interactive ripple-btn" id="submit-btn">
+              <span>Send Secure Booking Request</span>
+            </button>
+            <div id="form-success" class="form-success-msg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Booking request sent! A detailing specialist will call you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo logo hover-interactive">SOLO<span>SPA</span></a>
+          <p class="brand-tagline">Driven by Precision. Premium mobile automotive detailing and surface protection across the GTA.</p>
+          <div class="social-links">
+            <a href="https://instagram.com/solospa.gta" target="_blank" rel="noopener" class="social-icon hover-interactive" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="mailto:info@solospa.ca" class="social-icon hover-interactive" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M22 4l-10 7L2 4"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home" class="hover-interactive">Home</a></li>
+            <li><a href="#about" class="hover-interactive">About Us</a></li>
+            <li><a href="#services" class="hover-interactive">Detailing Services</a></li>
+            <li><a href="#memberships" class="hover-interactive">Concierge Club</a></li>
+            <li><a href="#gallery" class="hover-interactive">Work Gallery</a></li>
+            <li><a href="#contact" class="hover-interactive">Schedule Service</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-hours">
+          <h4>Hours of Precision</h4>
+          <ul>
+            <li><span>Monday - Friday</span> 8:00 AM - 8:00 PM</li>
+            <li><span>Saturday</span> 8:00 AM - 6:00 PM</li>
+            <li><span>Sunday</span> 9:00 AM - 5:00 PM</li>
+            <li><span>Emergency / VIP</span> 24/7 Priority booking</li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Office & Contact</h4>
+          <p>Greater Toronto Area (GTA), Ontario, Canada</p>
+          <p>Phone: <a href="tel:+16475550190" class="hover-interactive">+1 (647) 555-0190</a></p>
+          <p>Email: <a href="mailto:info@solospa.ca" class="hover-interactive">info@solospa.ca</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 SoloSpa Detailing & Restoration. All rights reserved. Driven by Precision in Toronto, ON.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons -->
+  <div class="floating-cta-container">
+    <!-- Back to Top Button -->
+    <button class="btn-floating scroll-top hover-interactive" id="btn-scroll-top" aria-label="Scroll to Top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/16475550190?text=Hi%20SoloSpa%2C%20I'd%20like%20to%20book%20a%20detailing%20appointment." target="_blank" rel="noopener" class="btn-floating whatsapp-btn hover-interactive" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.193 1.449 4.825 1.451 5.46.002 9.902-4.43 9.905-9.877.002-2.638-1.022-5.12-2.88-6.982-1.856-1.86-4.335-2.883-6.97-2.884-5.462 0-9.905 4.431-9.908 9.88-.001 1.748.459 3.456 1.332 4.956L1.845 22.25l6.59-1.747h-.01zM17.15 14.18c-.282-.142-1.67-.824-1.928-.918-.258-.095-.447-.142-.635.142-.188.283-.729.917-.894 1.106-.165.188-.33.213-.612.072-1.022-.513-1.68-.827-2.338-1.962-.51-.877-.852-1.956-.994-2.457-.142-.502-.015-.773.127-.914.127-.128.282-.33.424-.495.141-.165.188-.282.282-.47.094-.189.047-.354-.023-.496-.071-.142-.635-1.53-.87-2.096-.23-.553-.483-.477-.66-.486-.17-.008-.364-.01-.557-.01-.192 0-.507.072-.772.36-.266.289-1.014.992-1.014 2.418 0 1.427 1.037 2.803 1.182 2.992.144.19 2.038 3.111 4.935 4.36.689.297 1.227.474 1.646.607.692.22 1.322.19 1.82.115.555-.083 1.67-.682 1.905-1.34.235-.659.235-1.223.165-1.341-.07-.118-.259-.189-.54-.33z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
